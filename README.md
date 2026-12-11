@@ -31,7 +31,9 @@
 
 
 <p alignn="centre">
+  <a href="https://github.com/Shreaanshbit/Lunara">
             <img src="Lunara.png" alt="Lunara" width="2000px"/>
+  </a>
 </p>
 
 <p alignn="centre">
