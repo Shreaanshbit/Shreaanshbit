@@ -37,13 +37,17 @@
 </p>
 
 <p alignn="centre">
+  <a href="https://github.com/Shreaanshbit/Lunara">
             <img src="lunara_info.gif" alt="Lunara" width="1000px"/>
+  </a>
 </p>
 
 <hr>
 
 <p alignn="centre">
+  <a href="https://github.com/Shreaanshbit/Focus-Fusion">
             <img src="FocusFusion.png" alt="FocusFusion" width="2000px"/>
+  </a>
 </p>
 
 ### 📫 How to Reach Me
